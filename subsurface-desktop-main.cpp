@@ -139,7 +139,7 @@ int main(int argc, char **argv)
 		report_info("importing dive data from %s", join(importedFiles, std::string(", ")).c_str());
 	m->importFiles(importedFiles);
 	startupDiveNo = -1;
-	
+
 	if (verbose > 0)
 		print_files();
 	if (!quit)
